@@ -2,10 +2,48 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <title>내 웹사이트</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>내 홈페이지</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header, main, footer {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    nav a {
+      margin-right: 12px;
+    }
+  </style>
 </head>
 <body>
-  <h1>안녕하세요!</h1>
-  <p>첫 번째 웹 페이지입니다.</p>
+  <header>
+    <h1>환영합니다</h1>
+    <nav>
+      <a href="#about">소개</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>소개</h2>
+      <p>기본 웹페이지 구조를 담은 `index.html` 예제입니다.</p>
+    </section>
+
+    <section id="contact">
+      <h2>연락처</h2>
+      <p>이메일: example@example.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 내 홈페이지</p>
+  </footer>
 </body>
 </html>
